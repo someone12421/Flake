@@ -46,7 +46,7 @@
       binds = {
         "Mod+Shift+ESCAPE".action.show-hotkey-overlay = {};
         "Mod+Return".action.spawn = "kitty";
-        "Mod+B".action.spawn = "floorp";
+        "Mod+B".action.spawn = "flatpak run one.ablaze.floorp";
         "Mod+E".action.spawn = "dolphin";
         "Mod+Shift+E".action.quit = {};
         "Mod+Shift+S".action.screenshot = {};

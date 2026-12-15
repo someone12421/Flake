@@ -111,7 +111,7 @@
   };
 
   nvidia-hybrid.enable = true;
-  alvr.enable = true;
+  #alvr.enable = true;
 
   # Enable automatic login for the user.
   services.displayManager.autoLogin.enable = true;
@@ -154,7 +154,6 @@
 
     #Desktop Apps
     kitty
-    floorp-bin
     pixelflasher
     gparted
     qbittorrent
@@ -168,10 +167,14 @@
 
   services.flatpak = {
     enable = true;
-    update.onActivation = true;
+    update.auto = {
+      enable = true;
+      onCalendar = "weekly";
+    };
 
     packages = [
       "com.heroicgameslauncher.hgl"
+      "one.ablaze.floorp"
     ];
   };
 

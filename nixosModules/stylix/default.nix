@@ -45,6 +45,8 @@
       desktop = 10;
       popups = 10;
     };
+    
+    enableReleaseChecks = false;
    };
 
 #  home-manager.sharedModules = [
