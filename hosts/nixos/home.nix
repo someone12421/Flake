@@ -31,7 +31,7 @@
     # Packages
     pkgs.vesktop
     pkgs.fastfetch
-    pkgs.ungoogled-chromium
+    #pkgs.ungoogled-chromium
     pkgs.prismlauncher
     pkgs.r2modman
     pkgs.kdePackages.kdenlive
